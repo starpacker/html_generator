@@ -1,0 +1,36 @@
+# XiumiFlow AI - 依赖包清单
+# ============================
+# 安装命令: pip install -r requirements.txt
+
+# ---- 核心依赖（MVP 已使用）----
+
+# Jinja2 模板引擎 —— 用于将 JSON 数据渲染为 HTML
+jinja2>=3.1.0
+
+# BeautifulSoup4 —— 用于 HTML 解析和 Diff 比对
+beautifulsoup4>=4.12.0
+
+# OpenAI Python SDK —— 用于调用 LLM API（兼容 OpenAI 格式的网关）
+openai>=1.0.0
+
+# lxml —— BeautifulSoup 的高性能 HTML 解析后端
+lxml>=4.9.0
+
+# ---- M1 新增依赖 ----
+
+# requests —— HTTP 下载微信文章 HTML（Harvester 使用）
+requests>=2.31.0
+
+# Pydantic —— LLM 输出 JSON 结构化校验（Cleanser 使用）
+pydantic>=2.0.0
+
+# ---- v3 新增依赖 ----
+
+# PyYAML —— 多模型 LLM 配置文件解析
+pyyaml>=6.0
+
+# ---- 可选依赖 ----
+
+# Playwright —— 无头浏览器，requests 下载失败时的降级方案
+# 安装后还需运行: playwright install chromium
+# playwright>=1.40.0

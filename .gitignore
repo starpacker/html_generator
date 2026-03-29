@@ -1,0 +1,40 @@
+# XiumiFlow AI - Git Ignore
+# ==========================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/*.log
+
+# Generated outputs (keep structure, ignore content)
+generated_images/*.png
+generated_images/*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archive (historical files, not needed for production)
+archive/
+
+# Temporary
+*.tmp
+*.bak

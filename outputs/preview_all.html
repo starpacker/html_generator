@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XiumiFlow AI - 三篇高质量公众号文章预览</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { 
+    background: #f0f2f5; 
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  }
+  .header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .header h1 { font-size: 28px; margin-bottom: 10px; }
+  .header p { font-size: 16px; opacity: 0.9; }
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+  }
+  .stat-item { text-align: center; }
+  .stat-item .num { font-size: 36px; font-weight: bold; }
+  .stat-item .label { font-size: 13px; opacity: 0.8; }
+  .container { max-width: 800px; margin: 0 auto; padding: 30px 20px; }
+  .article-section {
+    background: white;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  }
+  .article-header {
+    padding: 20px 25px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  .article-badge {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .article-meta h2 { font-size: 17px; color: #333; }
+  .article-meta .tags { margin-top: 4px; }
+  .article-meta .tag {
+    display: inline-block;
+    padding: 2px 8px;
+    background: #f0f2f5;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #666;
+    margin-right: 5px;
+  }
+  .article-body { padding: 20px; }
+  .article-body iframe {
+    width: 100%;
+    border: none;
+    min-height: 600px;
+  }
+  .toggle-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #f8f9fa;
+    border: none;
+    border-top: 1px solid #eee;
+    cursor: pointer;
+    font-size: 14px;
+    color: #667eea;
+    font-weight: 500;
+  }
+  .toggle-btn:hover { background: #f0f2f5; }
+  .footer {
+    text-align: center;
+    padding: 30px;
+    color: #999;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🎨 XiumiFlow AI v2.0 — 文章生成成果展示</h1>
+  <p>M2 三步流水线：LLM 语义蓝图 → 智能模板检索 → Jinja2 渲染</p>
+  <div class="stats">
+    <div class="stat-item"><div class="num">3</div><div class="label">生成文章</div></div>
+    <div class="stat-item"><div class="num">18</div><div class="label">可用模板</div></div>
+    <div class="stat-item"><div class="num">0</div><div class="label">占位符残留</div></div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- 文章 1 -->
+  <div class="article-section">
+    <div class="article-header">
+      <div class="article-badge">1</div>
+      <div class="article-meta">
+        <h2>📱 2026年AI Agent元年：5个将彻底改变你工作方式的智能体应用</h2>
+        <div class="tags">
+          <span class="tag">🏷️ 科技/AI</span>
+          <span class="tag">💼 专业风</span>
+          <span class="tag">📊 19.7KB</span>
+        </div>
+      </div>
+    </div>
+    <div class="article-body">
+      <iframe src="output_article_1.html" onload="this.style.height=this.contentDocument.body.scrollHeight+'px';"></iframe>
+    </div>
+  </div>
+
+  <!-- 文章 2 -->
+  <div class="article-section">
+    <div class="article-header">
+      <div class="article-badge">2</div>
+      <div class="article-meta">
+        <h2>🌿 春季养生指南：中医教你3个简单方法告别"春困"</h2>
+        <div class="tags">
+          <span class="tag">🏷️ 健康养生</span>
+          <span class="tag">🌸 文艺风</span>
+          <span class="tag">📊 13.8KB</span>
+        </div>
+      </div>
+    </div>
+    <div class="article-body">
+      <iframe src="output_article_2.html" onload="this.style.height=this.contentDocument.body.scrollHeight+'px';"></iframe>
+    </div>
+  </div>
+
+  <!-- 文章 3 -->
+  <div class="article-section">
+    <div class="article-header">
+      <div class="article-badge">3</div>
+      <div class="article-meta">
+        <h2>⏰ 高效能人士的5个时间管理法则：每天多出2小时</h2>
+        <div class="tags">
+          <span class="tag">🏷️ 职场效率</span>
+          <span class="tag">💡 活泼风</span>
+          <span class="tag">📊 16.9KB</span>
+        </div>
+      </div>
+    </div>
+    <div class="article-body">
+      <iframe src="output_article_3.html" onload="this.style.height=this.contentDocument.body.scrollHeight+'px';"></iframe>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>XiumiFlow AI v2.0 | M2 语义检索模式 | 18 模板 × 3 篇文章 | 零占位符</p>
+  <p>所有文章可直接复制 HTML 到秀米编辑器使用</p>
+</div>
+
+</body>
+</html>

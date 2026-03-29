@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "total": 20,
+    "success": 20,
+    "failed": 0,
+    "validation_failed": 0,
+    "render_failed": 0,
+    "after_dedup": 15,
+    "new_templates": 15
+  },
+  "failed": [],
+  "cleaned_types": [
+    "image_single",
+    "title_card",
+    "card",
+    "numbered_section",
+    "numbered_section",
+    "numbered_section",
+    "card",
+    "paragraph_decorated",
+    "numbered_section",
+    "banner",
+    "title_card",
+    "subtitle",
+    "card",
+    "title_card",
+    "card"
+  ]
+}

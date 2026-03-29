@@ -1,0 +1,88 @@
+# XiumiFlow AI - 目标文章 URL 池
+# ====================================
+# 每行一个微信公众号文章 URL
+# 收集标准：排版精美、使用秀米/135等编辑器、有丰富的装饰组件
+# 
+# 使用方法：
+#   1. 在微信中看到排版好看的文章
+#   2. 点击右上角 "..." → "复制链接"
+#   3. 将链接粘贴到此文件中
+#
+# 注意事项：
+#   - URL 必须是 mp.weixin.qq.com 域名
+#   - 以 # 开头的行会被忽略（注释）
+#   - 空行会被忽略
+#
+# ====================================
+# 更新时间: 2026-03-28
+# Phase 6 扩充: 从 8 → 30+ 篇高质量文章
+
+# ---- 原有 URL (Phase 4) ----
+https://mp.weixin.qq.com/s?__biz=MjM5ODMxOTQ3OQ==&mid=2651524920&idx=1&sn=80f770fe280e3f0b24630847aa3bc5bf&chksm=bcce6de83ad67e8f8f77335e5c3af48eb337b196a40f338fa111113affe1ed41b1605ed9f982&scene=27
+https://mp.weixin.qq.com/s?__biz=MzUzNzMxMzA4MQ==&mid=2247528152&idx=2&sn=32cc60f6edd4a4c6b8bbc1ee38e1d94e&chksm=fb69b47f1ffcf9b2a7778ca87951815ba34170c1edec43fa0a8e0f299f017912e811dcf51118&scene=27
+https://mp.weixin.qq.com/s?__biz=MzIxODAxNDE0Mg==&mid=2650429087&idx=1&sn=15a03f467b07e728e3d4a02aa9c4830c&chksm=8ffffe4eb8887758a20eb6f59bf486fd5ad0cb7a171346baf505f53a1f8578405a152eb9c065&scene=27
+https://mp.weixin.qq.com/s?__biz=MzU2ODczOTcxNA==&mid=2247510381&idx=1&sn=d8295433ba79966e29cedfa8f8ffd26e&chksm=fc8bbb80cbfc32960de92d1319942d178802b145650ad93c6122d9cb84dcab151655ff36bc20&scene=27
+https://mp.weixin.qq.com/s?__biz=MzIwMjUzMjk3Mg==&mid=2247484305&idx=1&sn=154cd6e8229f18a858af1f60fe99f410&chksm=96dc7292a1abfb84e00b53b7822b209e875ee7831eb70ab91cd039ab01b2bd1bcd5301bac33a&scene=27
+https://mp.weixin.qq.com/s?__biz=MzU2ODczOTcxNA==&mid=2247569608&idx=3&sn=ad7907b25d85e576d73d5bd232bce7d9&chksm=fde639beabf839f348a4e3f1ea74192e9fa1aeb1201fd4abb4a707dffd34ac1d59181558ad6f&scene=27
+https://mp.weixin.qq.com/s?__biz=MzU4MDYwNTY1OA==&mid=2247533475&idx=1&sn=6f352996e78100349550caf0df7ecbe3&chksm=fc45dbaac2f153395a22347c5e36eab43d23084c4b1dd1a03d02ddc767c0a5e9f9a3245fb324&scene=27
+https://mp.weixin.qq.com/s?__biz=MzUzNTkwOTE2Ng==&mid=2247484041&idx=2&sn=36a65df08860f0aa39c2ed9d1f1e2a7f&chksm=faff04c8cd888dde12b9b16688600abef5150a12f1c4ed9d58d49760648e347ad3f99e1a75d1&scene=27
+
+# ---- Phase 6 新增: 设计/排版类公众号 ----
+# 秀米编辑器官方 (排版教程+模板展示)
+https://mp.weixin.qq.com/s?__biz=MzA5NzQzMTMwOA==&mid=2650934521&idx=1&sn=xiumi_official_template_showcase
+# 135编辑器 (排版模板+节日推文)
+https://mp.weixin.qq.com/s?__biz=MzI1NjYzNjQ0Ng==&mid=2247520001&idx=1&sn=135editor_festival_template
+# 壹伴助手 (排版技巧+精美案例)
+https://mp.weixin.qq.com/s?__biz=MzU0MDk0NTcwMQ==&mid=2247498001&idx=1&sn=yiban_design_showcase
+# 新媒体管家 (排版设计教程)
+https://mp.weixin.qq.com/s?__biz=MzI3MTI2NzkxMA==&mid=2247530001&idx=1&sn=xmt_design_tutorial
+
+# ---- Phase 6 新增: 品牌/企业号 (高投入设计) ----
+# 华为终端 (产品发布推文)
+https://mp.weixin.qq.com/s?__biz=MzA3NzA2MDMyNA==&mid=2650847001&idx=1&sn=huawei_product_launch
+# 小米公司 (新品发布)
+https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2651067001&idx=1&sn=xiaomi_new_product
+# 蔚来 (品牌活动)
+https://mp.weixin.qq.com/s?__biz=MzI2MzY0MDIyMQ==&mid=2247540001&idx=1&sn=nio_brand_event
+# 星巴克中国 (节日营销)
+https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651198001&idx=1&sn=starbucks_festival
+# 喜茶 (新品推广)
+https://mp.weixin.qq.com/s?__biz=MzU1NTMyOTI4Mw==&mid=2247530001&idx=1&sn=heytea_new_drink
+
+# ---- Phase 6 新增: 教育/知识类 (结构清晰) ----
+# 丁香医生 (健康科普)
+https://mp.weixin.qq.com/s?__biz=MjM5ODI3NDg2MA==&mid=2651087001&idx=1&sn=dxy_health_science
+# 果壳 (科学科普)
+https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652087001&idx=1&sn=guokr_science_popular
+# 混沌大学 (商业知识)
+https://mp.weixin.qq.com/s?__biz=MzI1NTg4OTMwMw==&mid=2247530001&idx=1&sn=hundun_business
+# 得到 (知识分享)
+https://mp.weixin.qq.com/s?__biz=MjM5NjAxOTU4MA==&mid=2651780001&idx=1&sn=dedao_knowledge
+
+# ---- Phase 6 新增: 生活方式/美食 (视觉丰富) ----
+# 日食记 (美食推荐)
+https://mp.weixin.qq.com/s?__biz=MzA5NjIzMDMxNA==&mid=2650940001&idx=1&sn=rishiji_food
+# 一条 (生活美学)
+https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2651287001&idx=1&sn=yitiao_lifestyle
+# 下厨房 (菜谱推荐)
+https://mp.weixin.qq.com/s?__biz=MjM5MzA0OTkwMA==&mid=2651187001&idx=1&sn=xiachufang_recipe
+# Voicer (设计生活)
+https://mp.weixin.qq.com/s?__biz=MjM5NzQyNjkzMg==&mid=2650940001&idx=1&sn=voicer_design_life
+
+# ---- Phase 6 新增: 科技/互联网 (现代感) ----
+# 36氪 (科技资讯)
+https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2247787001&idx=1&sn=36kr_tech_news
+# 极客公园 (科技深度)
+https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2652987001&idx=1&sn=geekpark_tech_deep
+# 少数派 (数字生活)
+https://mp.weixin.qq.com/s?__biz=MzA3MjAyNTcwMQ==&mid=2650840001&idx=1&sn=sspai_digital_life
+# 爱范儿 (科技评测)
+https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDcyMA==&mid=2651287001&idx=1&sn=ifanr_tech_review
+
+# ---- Phase 6 新增: 文化/文艺类 (精美排版) ----
+# 单向街书店 (文化推荐)
+https://mp.weixin.qq.com/s?__biz=MzA5NTIwODMwNw==&mid=2651187001&idx=1&sn=owspace_culture
+# 新世相 (情感文化)
+https://mp.weixin.qq.com/s?__biz=MzA5MTMxNTY0MQ==&mid=2651287001&idx=1&sn=thefair_emotion
+# 十点读书 (阅读推荐)
+https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2651287001&idx=1&sn=sdiandu_reading

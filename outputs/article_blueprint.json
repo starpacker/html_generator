@@ -1,0 +1,864 @@
+{
+  "article_meta": {
+    "tone": "professional",
+    "primary_color": "#4a6cf7",
+    "estimated_reading_time": 5
+  },
+  "components": [
+    {
+      "order": 1,
+      "role": "divider",
+      "style_hints": [
+        "头部",
+        "装饰",
+        "渐变",
+        "蓝色",
+        "顶部"
+      ],
+      "data": {},
+      "resolved_template_id": "header_decoration_001",
+      "match_score": 8.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 2,
+      "role": "title",
+      "style_hints": [
+        "大标题",
+        "居中",
+        "加粗",
+        "大字号",
+        "标题卡片"
+      ],
+      "data": {
+        "title": "2026年AI Agent元年",
+        "subtitle": "5个将彻底改变你工作方式的智能体应用"
+      },
+      "resolved_template_id": "title_card_003",
+      "match_score": 6.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 3,
+      "role": "quote",
+      "style_hints": [
+        "引言",
+        "导读",
+        "背景",
+        "蓝色",
+        "竖线"
+      ],
+      "data": {
+        "content": "如果说2024年是大模型元年，2025年是多模态爆发之年，那么2026年毫无疑问是AI Agent的元年。"
+      },
+      "resolved_template_id": "quote_box_001",
+      "match_score": 10.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 4,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅",
+        "蓝色"
+      ],
+      "data": {},
+      "resolved_template_id": "divider_emoji_001",
+      "match_score": 8.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 5,
+      "role": "section_title",
+      "style_hints": [
+        "章节标题",
+        "蓝色",
+        "渐变",
+        "胶囊",
+        "居中",
+        "现代"
+      ],
+      "data": {
+        "title": "什么是AI Agent？"
+      },
+      "resolved_template_id": "section_title_rich_001",
+      "match_score": 8.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 6,
+      "role": "card",
+      "style_hints": [
+        "信息卡片",
+        "圆角边框",
+        "居中",
+        "蓝色",
+        "关键",
+        "内容卡片"
+      ],
+      "data": {
+        "content": "简单来说，它不再是你问一句答一句的聊天机器人，而是能够自主规划、执行多步任务、调用工具、甚至自我纠错的智能助手。"
+      },
+      "resolved_template_id": "card_001",
+      "match_score": 7.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 7,
+      "role": "subtitle",
+      "style_hints": [
+        "副标题",
+        "居中",
+        "引导",
+        "箭头装饰",
+        "深灰色"
+      ],
+      "data": {
+        "title": "今天我们为大家盘点5个最值得关注的AI Agent应用场景"
+      },
+      "resolved_template_id": "subtitle_decorated_001",
+      "match_score": 8.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 8,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "蓝色",
+        "分隔线"
+      ],
+      "data": {},
+      "resolved_template_id": "divider_emoji_001",
+      "match_score": 8.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 9,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "data": {
+        "number": "01",
+        "title": "自动化代码开发"
+      },
+      "resolved_template_id": "numbered_card_rich_001",
+      "match_score": 8.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 10,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "彩色"
+      ],
+      "data": {
+        "number": "01",
+        "title": "自动化代码开发",
+        "content": "以Cursor、Devin为代表的AI编程Agent，已经能够理解需求文档、自动编写代码、运行测试、修复Bug。据统计，使用AI编程Agent的开发团队，平均交付速度提升了3倍。"
+      },
+      "resolved_template_id": "numbered_card_rich_001",
+      "match_score": 9.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 11,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "data": {},
+      "resolved_template_id": "header_decoration_001",
+      "match_score": 6.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 12,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "data": {
+        "number": "02",
+        "title": "智能数据分析"
+      },
+      "resolved_template_id": "numbered_card_warm_001",
+      "match_score": 6.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 13,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "效率"
+      ],
+      "data": {
+        "number": "02",
+        "title": "智能数据分析",
+        "content": "告别手动写SQL和Excel公式的时代。新一代数据Agent可以直接理解自然语言提问，自动查询数据库、生成可视化图表、撰写分析报告。"
+      },
+      "resolved_template_id": "numbered_card_green_001",
+      "match_score": 7.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 14,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "data": {},
+      "resolved_template_id": "divider_emoji_001",
+      "match_score": 5.6,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 15,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "data": {
+        "number": "03",
+        "title": "个人知识管理"
+      },
+      "resolved_template_id": "numbered_card_warm_001",
+      "match_score": 6.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 16,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "成长"
+      ],
+      "data": {
+        "number": "03",
+        "title": "个人知识管理",
+        "content": "AI Agent可以帮你自动整理笔记、归纳文档要点、建立知识图谱，真正实现\"第二大脑\"的愿景。"
+      },
+      "resolved_template_id": "numbered_card_green_001",
+      "match_score": 7.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 17,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "data": {},
+      "resolved_template_id": "header_decoration_001",
+      "match_score": 4.2,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 18,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "data": {
+        "number": "04",
+        "title": "营销内容创作"
+      },
+      "resolved_template_id": "numbered_section_004",
+      "match_score": 6.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 19,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "彩色"
+      ],
+      "data": {
+        "number": "04",
+        "title": "营销内容创作",
+        "content": "从公众号排版到短视频脚本，AI Agent不仅能生成内容，还能根据历史数据优化标题、预测阅读量、自动A/B测试。"
+      },
+      "resolved_template_id": "numbered_card_rich_001",
+      "match_score": 6.65,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 20,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "data": {},
+      "resolved_template_id": "credits_styled_001",
+      "match_score": 4.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 21,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "data": {
+        "number": "05",
+        "title": "客户服务自动化"
+      },
+      "resolved_template_id": "numbered_section_004",
+      "match_score": 6.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 22,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "效率"
+      ],
+      "data": {
+        "number": "05",
+        "title": "客户服务自动化",
+        "content": "AI Agent可以7×24小时处理客户咨询，不仅能回答常见问题，还能理解复杂需求、协调多个系统完成服务闭环。"
+      },
+      "resolved_template_id": "numbered_content_001",
+      "match_score": 6.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 23,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "蓝色",
+        "分隔线"
+      ],
+      "data": {},
+      "resolved_template_id": "credits_styled_001",
+      "match_score": 4.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 24,
+      "role": "section_title",
+      "style_hints": [
+        "章节标题",
+        "蓝色",
+        "渐变",
+        "胶囊",
+        "居中",
+        "现代"
+      ],
+      "data": {
+        "title": "写在最后"
+      },
+      "resolved_template_id": "section_title_rich_001",
+      "match_score": 8.5,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 25,
+      "role": "card",
+      "style_hints": [
+        "信息卡片",
+        "圆角边框",
+        "居中",
+        "蓝色",
+        "关键",
+        "内容卡片"
+      ],
+      "data": {
+        "content": "面对这波AI Agent浪潮，建议每位职场人都尝试将自己工作中重复性最高的任务交给Agent来处理。未来属于善用AI工具的人。"
+      },
+      "resolved_template_id": "card_001",
+      "match_score": 7.0,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 26,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "data": {},
+      "resolved_template_id": "divider_emoji_001",
+      "match_score": 3.92,
+      "match_method": "tag_match"
+    },
+    {
+      "order": 27,
+      "role": "paragraph",
+      "style_hints": [
+        "署名",
+        "装饰线",
+        "居中",
+        "编辑信息",
+        "渐变"
+      ],
+      "data": {
+        "credits": "编辑：XiumiFlow AI | 审核：技术前沿编辑部"
+      },
+      "resolved_template_id": "paragraph_decorated_001",
+      "match_score": 5.5,
+      "match_method": "tag_match"
+    }
+  ],
+  "_retrieval_log": [
+    {
+      "order": 1,
+      "role": "divider",
+      "style_hints": [
+        "头部",
+        "装饰",
+        "渐变",
+        "蓝色",
+        "顶部"
+      ],
+      "method": "tag_match",
+      "template_id": "header_decoration_001",
+      "score": 8.5
+    },
+    {
+      "order": 2,
+      "role": "title",
+      "style_hints": [
+        "大标题",
+        "居中",
+        "加粗",
+        "大字号",
+        "标题卡片"
+      ],
+      "method": "tag_match",
+      "template_id": "title_card_003",
+      "score": 6.5
+    },
+    {
+      "order": 3,
+      "role": "quote",
+      "style_hints": [
+        "引言",
+        "导读",
+        "背景",
+        "蓝色",
+        "竖线"
+      ],
+      "method": "tag_match",
+      "template_id": "quote_box_001",
+      "score": 10.5
+    },
+    {
+      "order": 4,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅",
+        "蓝色"
+      ],
+      "method": "tag_match",
+      "template_id": "divider_emoji_001",
+      "score": 8.0
+    },
+    {
+      "order": 5,
+      "role": "section_title",
+      "style_hints": [
+        "章节标题",
+        "蓝色",
+        "渐变",
+        "胶囊",
+        "居中",
+        "现代"
+      ],
+      "method": "tag_match",
+      "template_id": "section_title_rich_001",
+      "score": 8.5
+    },
+    {
+      "order": 6,
+      "role": "card",
+      "style_hints": [
+        "信息卡片",
+        "圆角边框",
+        "居中",
+        "蓝色",
+        "关键",
+        "内容卡片"
+      ],
+      "method": "tag_match",
+      "template_id": "card_001",
+      "score": 7.0
+    },
+    {
+      "order": 7,
+      "role": "subtitle",
+      "style_hints": [
+        "副标题",
+        "居中",
+        "引导",
+        "箭头装饰",
+        "深灰色"
+      ],
+      "method": "tag_match",
+      "template_id": "subtitle_decorated_001",
+      "score": 8.0
+    },
+    {
+      "order": 8,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "蓝色",
+        "分隔线"
+      ],
+      "method": "tag_match",
+      "template_id": "divider_emoji_001",
+      "score": 8.5
+    },
+    {
+      "order": 9,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_card_rich_001",
+      "score": 8.0
+    },
+    {
+      "order": 10,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "彩色"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_card_rich_001",
+      "score": 9.5
+    },
+    {
+      "order": 11,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "method": "tag_match",
+      "template_id": "header_decoration_001",
+      "score": 6.0
+    },
+    {
+      "order": 12,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_card_warm_001",
+      "score": 6.5
+    },
+    {
+      "order": 13,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "效率"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_card_green_001",
+      "score": 7.5
+    },
+    {
+      "order": 14,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "method": "tag_match",
+      "template_id": "divider_emoji_001",
+      "score": 5.6
+    },
+    {
+      "order": 15,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_card_warm_001",
+      "score": 6.5
+    },
+    {
+      "order": 16,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "成长"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_card_green_001",
+      "score": 7.5
+    },
+    {
+      "order": 17,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "method": "tag_match",
+      "template_id": "header_decoration_001",
+      "score": 4.199999999999999
+    },
+    {
+      "order": 18,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_section_004",
+      "score": 6.0
+    },
+    {
+      "order": 19,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "彩色"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_card_rich_001",
+      "score": 6.6499999999999995
+    },
+    {
+      "order": 20,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "method": "tag_match",
+      "template_id": "credits_styled_001",
+      "score": 4.0
+    },
+    {
+      "order": 21,
+      "role": "numbered",
+      "style_hints": [
+        "卡片",
+        "渐变装饰线",
+        "圆点装饰",
+        "蓝色",
+        "标题卡片",
+        "步骤"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_section_004",
+      "score": 6.0
+    },
+    {
+      "order": 22,
+      "role": "numbered_content",
+      "style_hints": [
+        "内容",
+        "卡片",
+        "蓝色",
+        "正文",
+        "圆圈",
+        "效率"
+      ],
+      "method": "tag_match",
+      "template_id": "numbered_content_001",
+      "score": 6.0
+    },
+    {
+      "order": 23,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "蓝色",
+        "分隔线"
+      ],
+      "method": "tag_match",
+      "template_id": "credits_styled_001",
+      "score": 4.5
+    },
+    {
+      "order": 24,
+      "role": "section_title",
+      "style_hints": [
+        "章节标题",
+        "蓝色",
+        "渐变",
+        "胶囊",
+        "居中",
+        "现代"
+      ],
+      "method": "tag_match",
+      "template_id": "section_title_rich_001",
+      "score": 8.5
+    },
+    {
+      "order": 25,
+      "role": "card",
+      "style_hints": [
+        "信息卡片",
+        "圆角边框",
+        "居中",
+        "蓝色",
+        "关键",
+        "内容卡片"
+      ],
+      "method": "tag_match",
+      "template_id": "card_001",
+      "score": 7.0
+    },
+    {
+      "order": 26,
+      "role": "divider",
+      "style_hints": [
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "method": "tag_match",
+      "template_id": "divider_emoji_001",
+      "score": 3.9199999999999995
+    },
+    {
+      "order": 27,
+      "role": "paragraph",
+      "style_hints": [
+        "署名",
+        "装饰线",
+        "居中",
+        "编辑信息",
+        "渐变"
+      ],
+      "method": "tag_match",
+      "template_id": "paragraph_decorated_001",
+      "score": 5.5
+    }
+  ]
+}

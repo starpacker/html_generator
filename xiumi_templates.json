@@ -1,0 +1,813 @@
+{
+  "version": "3.0.0",
+  "description": "XiumiFlow AI 组件模板库 —— 秀米风格微信公众号排版模板",
+  "author": "XiumiFlow AI",
+  "notes": [
+    "所有模板严格遵循微信公众号 HTML 规范：纯 Inline CSS，无 <style> 标签",
+    "模板使用 Jinja2 变量语法 {{ variable }}，由 generator.py 渲染",
+    "嵌套 <section> 结构还原秀米编辑器的组件化设计",
+    "所有尺寸单位使用 px，颜色使用 HEX",
+    "v2.0: 包含从真实公众号文章中提取并 LLM 清洗的组件模板"
+  ],
+  "templates": [
+    {
+      "template_id": "image_single_001",
+      "category": "image",
+      "description": "单图展示组件，图片居中显示，底部有负边距用于与下方元素叠加衔接",
+      "tags": [
+        "装饰图",
+        "居中",
+        "叠加衔接",
+        "全宽"
+      ],
+      "variables": {
+        "image_url": "图片地址（微信 CDN 或占位符）"
+      },
+      "html_template": "<section style=\"text-align: center;margin: 0px 0px -25px;line-height: 0;box-sizing: border-box;\"><section style=\"max-width: 100%;vertical-align: middle;display: inline-block;line-height: 0;box-sizing: border-box;\"><img data-src=\"{{ image_url }}\" style=\"vertical-align: middle;max-width: 100%;width: 100%;box-sizing: border-box;\" width=\"100%\"/></section></section>"
+    },
+    {
+      "template_id": "title_card_002",
+      "category": "title",
+      "description": "居中大号浅色粗体标题，适用于深色背景上的主标题展示",
+      "tags": [
+        "居中",
+        "大字号",
+        "浅色文字",
+        "粗体",
+        "简约"
+      ],
+      "variables": {
+        "title": "标题文字内容"
+      },
+      "html_template": "<section style=\"text-align: center;font-size: 36px;color: rgb(241, 241, 241);line-height: 1;box-sizing: border-box;\"><p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ title }}</strong></p></section>"
+    },
+    {
+      "template_id": "subtitle_001",
+      "category": "subtitle",
+      "description": "带上边框线的居中副标题，文字两侧有向下箭头装饰，适用于征集、号召类场景",
+      "tags": [
+        "居中",
+        "边框线",
+        "箭头装饰",
+        "号召",
+        "深灰色"
+      ],
+      "variables": {
+        "title": "标题文字内容"
+      },
+      "html_template": "<section style=\"margin: -10px 0px 0px; text-align: center; box-sizing: border-box;\">\n  <section style=\"padding: 3px; display: inline-block; border-top: 1px solid #34363c; font-size: 18px; color: #34363c; box-sizing: border-box;\">\n    <p style=\"margin: 0px; padding: 0px; box-sizing: border-box;\">\n      <strong style=\"box-sizing: border-box;\">↓ <span style=\"box-sizing: border-box;\">{{ title }}</span> ↓</strong>\n    </p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "card_003",
+      "category": "card",
+      "description": "圆角顶部边框信息卡片，橙色边框，内含多组标签-值键值对，适用于活动信息、组织信息等场景",
+      "tags": [
+        "圆角",
+        "橙色边框",
+        "信息卡片",
+        "键值对"
+      ],
+      "variables": {
+        "label_1": "label_1 参数",
+        "value_1": "value_1 参数",
+        "label_2": "label_2 参数",
+        "value_2": "value_2 参数",
+        "label_3": "label_3 参数",
+        "value_3": "value_3 参数"
+      },
+      "html_template": "<section style=\"text-align: center;justify-content: center;display: flex;flex-flow: row nowrap;margin: 0px 0px -20px;box-sizing: border-box;\">\n  <section style=\"display: inline-block;width: 85%;vertical-align: top;align-self: flex-start;flex: 0 0 auto;height: auto;padding: 0px 20px 20px;border-style: solid;border-width: 2px;border-color: rgb(228, 105, 57);border-top-left-radius: 50px;border-top-right-radius: 50px;overflow: hidden;box-sizing: border-box;\">\n    <section style=\"margin: 10px 0px 0px;box-sizing: border-box;\">\n      <section style=\"font-size: 15px;box-sizing: border-box;\">\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\"><span style=\"color: rgb(52, 54, 60);box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ label_1 }}</strong></span></p>\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ value_1 }}</p>\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\"><br/></p>\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\"><span style=\"color: rgb(52, 54, 60);box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ label_2 }}</strong></span></p>\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ value_2 }}</p>\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\"><br/></p>\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\"><span style=\"color: rgb(52, 54, 60);box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ label_3 }}</strong></span></p>\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ value_3 }}</p>\n      </section>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "title_card_003",
+      "category": "title",
+      "description": "橙色圆角胶囊标题卡片，白色加粗文字居中显示，底部有负边距可与下方内容叠加",
+      "tags": [
+        "胶囊标题",
+        "橙色",
+        "圆角",
+        "居中",
+        "加粗"
+      ],
+      "variables": {
+        "title": "标题文字内容"
+      },
+      "html_template": "<section style=\"display: flex;width: 100%;flex-flow: column nowrap;box-sizing: border-box;\">\n  <section style=\"z-index: 2;box-sizing: border-box;\">\n    <section style=\"text-align: center;justify-content: center;display: flex;flex-flow: row nowrap;margin: 0px 0px -20px;box-sizing: border-box;\">\n      <section style=\"display: inline-block;width: auto;vertical-align: top;align-self: flex-start;flex: 0 0 auto;min-width: 5%;max-width: 100%;height: auto;background-color: #E46939;padding: 5px 15px;border-radius: 20px;overflow: hidden;box-sizing: border-box;\">\n        <section style=\"text-align: justify;color: #FFFFFF;font-size: 18px;box-sizing: border-box;\">\n          <p style=\"white-space: normal;margin: 0px;padding: 0px;box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ title }}</strong></p>\n        </section>\n      </section>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "card_004",
+      "category": "card",
+      "description": "带圆角橙色边框的卡片容器，上部为分类说明区（带高亮序号标题），中部为绿色标签式小标题（两侧黄色装饰线），下部为白底详细内容区",
+      "tags": [
+        "圆角边框",
+        "橙色主题",
+        "分类说明",
+        "标签标题",
+        "装饰线",
+        "内容卡片"
+      ],
+      "variables": {
+        "item_one_title": "标题文字内容",
+        "item_one_text": "文本内容",
+        "item_two_title": "标题文字内容",
+        "item_two_text": "文本内容",
+        "section_title": "标题文字内容",
+        "content": "文本内容"
+      },
+      "html_template": "<section style=\"text-align: center;justify-content: center;display: flex;flex-flow: row nowrap;margin: 0px 0px -20px;box-sizing: border-box;\">\n  <section style=\"display: inline-block;width: 85%;vertical-align: top;align-self: flex-start;flex: 0 0 auto;height: auto;padding: 0px 20px 20px;border-style: solid;border-width: 2px;border-color: rgb(228, 105, 57);border-top-left-radius: 50px;border-top-right-radius: 50px;overflow: hidden;box-sizing: border-box;\">\n    <section style=\"margin: 0px 0px 10px;box-sizing: border-box;\">\n      <section style=\"text-align: justify;font-size: 15px;box-sizing: border-box;\">\n        <p style=\"text-indent: 2.125em;white-space: normal;margin: 0px;padding: 0px;box-sizing: border-box;\"><span style=\"color: rgb(228, 105, 57);box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\"><span style=\"text-indent: 2.125em;box-sizing: border-box;\">{{ item_one_title }}</span></strong><span style=\"text-indent: 2.125em;box-sizing: border-box;\">：</span></span><span style=\"text-indent: 2.125em;box-sizing: border-box;\">{{ item_one_text }}</span></p>\n        <p style=\"text-indent: 2.125em;white-space: normal;margin: 0px;padding: 0px;box-sizing: border-box;\"><span style=\"color: rgb(228, 105, 57);box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ item_two_title }}</strong>：</span>{{ item_two_text }}</p>\n      </section>\n    </section>\n    <section style=\"justify-content: center;display: flex;flex-flow: row nowrap;box-sizing: border-box;\">\n      <section style=\"display: inline-block;vertical-align: top;width: 33.33%;box-sizing: border-box;\">\n        <section style=\"margin: 12px 0px 0px;box-sizing: border-box;\">\n          <section style=\"display: inline-block;width: 88%;height: 2px;vertical-align: top;overflow: hidden;background-color: rgb(252, 169, 24);border-radius: 6px;box-sizing: border-box;\"></section>\n        </section>\n      </section>\n      <section style=\"display: inline-block;vertical-align: top;width: auto;align-self: flex-start;flex: 0 0 auto;background-color: rgb(92, 199, 161);min-width: 5%;max-width: 100%;height: auto;padding: 0px 15px;border-radius: 4px;overflow: hidden;box-sizing: border-box;\">\n        <section style=\"text-align: justify;color: rgb(255, 255, 255);font-size: 18px;box-sizing: border-box;\">\n          <p style=\"text-align: center;white-space: normal;margin: 0px;padding: 0px;box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ section_title }}</strong></p>\n        </section>\n      </section>\n      <section style=\"display: inline-block;vertical-align: top;width: 33.33%;box-sizing: border-box;\">\n        <section style=\"margin: 12px 0px 0px;box-sizing: border-box;\">\n          <section style=\"display: inline-block;width: 88%;height: 2px;vertical-align: top;overflow: hidden;background-color: rgb(252, 169, 24);border-radius: 6px;box-sizing: border-box;\"></section>\n        </section>\n      </section>\n    </section>\n    <section style=\"text-align: left;justify-content: flex-start;display: flex;flex-flow: row nowrap;margin: -10px 0px 0px;box-sizing: border-box;\">\n      <section style=\"display: inline-block;width: 100%;vertical-align: top;align-self: flex-start;flex: 0 0 auto;background-color: rgb(255, 255, 255);padding: 21px;box-sizing: border-box;\">\n        <section style=\"margin: -10px 0px -20px;box-sizing: border-box;\">\n          <section style=\"text-align: justify;font-size: 15px;box-sizing: border-box;\">\n            {{ content }}\n          </section>\n        </section>\n      </section>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "numbered_content_001",
+      "category": "numbered_content",
+      "description": "绿色编号标题+正文内容组件，上方为绿色渐变胶囊编号标题（带白色圆点装饰和绿色阴影），下方为左侧绿色竖线装饰的正文段落，适用于带正文的编号章节",
+      "tags": [
+        "绿色",
+        "编号",
+        "正文",
+        "内容",
+        "竖线装饰",
+        "章节",
+        "步骤",
+        "胶囊标题"
+      ],
+      "variables": {
+        "number": "编号/序号",
+        "title": "标题文字内容",
+        "content": "正文段落内容"
+      },
+      "html_template": "<section style=\"margin: 20px 0px 15px;box-sizing: border-box;\">\n  <section style=\"text-align: center;justify-content: center;display: flex;flex-flow: row;margin: 0px 0px 12px;box-sizing: border-box;\">\n    <section style=\"display: inline-block;width: auto;vertical-align: top;align-self: flex-start;flex: 0 0 auto;border-radius: 50px;overflow: hidden;padding: 5px 18px;background-image: linear-gradient(135deg, rgb(91,168,74) 0%, rgb(127,210,109) 100%);box-shadow: rgba(127,210,109,0.25) 3px 3px 0px 0px;box-sizing: border-box;\">\n      <section style=\"justify-content: center;display: flex;flex-flow: row;box-sizing: border-box;\">\n        <section style=\"display: inline-block;vertical-align: middle;width: auto;align-self: center;flex: 0 0 auto;line-height: 0;box-sizing: border-box;\">\n          <section style=\"display: inline-block;width: 8px;height: 8px;vertical-align: top;overflow: hidden;border-radius: 100%;background-color: rgb(255,255,255);box-sizing: border-box;\"></section>\n        </section>\n        <section style=\"display: inline-block;vertical-align: middle;width: auto;align-self: center;flex: 0 0 auto;padding: 0px 10px;box-sizing: border-box;\">\n          <section style=\"text-align: justify;color: rgb(255,255,255);letter-spacing: 2px;font-size: 16px;box-sizing: border-box;\">\n            <p style=\"white-space: normal;margin: 0px;padding: 0px;box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ number }}  {{ title }}</strong></p>\n          </section>\n        </section>\n        <section style=\"display: inline-block;vertical-align: middle;width: auto;align-self: center;flex: 0 0 auto;line-height: 0;box-sizing: border-box;\">\n          <section style=\"display: inline-block;width: 8px;height: 8px;vertical-align: top;overflow: hidden;border-radius: 100%;background-color: rgb(255,255,255);box-sizing: border-box;\"></section>\n        </section>\n      </section>\n    </section>\n  </section>\n  <section style=\"margin: 0px 5%;padding: 15px 20px;border-left: 3px solid rgb(127,210,109);box-sizing: border-box;\">\n    <section style=\"text-align: justify;font-size: 15px;color: rgb(63,63,63);line-height: 2;letter-spacing: 1.5px;box-sizing: border-box;\">\n      <p style=\"white-space: normal;margin: 0px;padding: 0px;box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "body_paragraph_001",
+      "category": "body",
+      "description": "简洁正文段落组件，首行缩进2em，适合公众号正文长段落展示，灰色文字、2倍行高、1.5px字间距",
+      "tags": [
+        "正文",
+        "段落",
+        "简约",
+        "首行缩进",
+        "灰色文字"
+      ],
+      "variables": {
+        "content": "正文段落内容"
+      },
+      "html_template": "<section style=\"margin: 10px 5%;padding: 0px 10px;box-sizing: border-box;\">\n  <section style=\"text-align: justify;font-size: 15px;color: rgb(63,63,63);line-height: 2;letter-spacing: 1.5px;box-sizing: border-box;\">\n    <p style=\"text-indent: 2em;white-space: normal;margin: 0px 0px 0.8em;padding: 0px;box-sizing: border-box;\">{{ content }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "section_title_001",
+      "category": "section_title",
+      "description": "绿色渐变胶囊居中章节标题，适用于无编号的章节/段落标题",
+      "tags": [
+        "绿色",
+        "胶囊",
+        "居中",
+        "章节标题",
+        "简约"
+      ],
+      "variables": {
+        "title": "标题文字内容"
+      },
+      "html_template": "<section style=\"text-align: center;justify-content: center;display: flex;flex-flow: row;margin: 25px 0px 10px;box-sizing: border-box;\">\n  <section style=\"display: inline-block;width: auto;vertical-align: top;align-self: flex-start;flex: 0 0 auto;border-radius: 50px;overflow: hidden;padding: 6px 22px;background-image: linear-gradient(135deg, rgb(91,168,74) 0%, rgb(127,210,109) 100%);box-shadow: rgba(127,210,109,0.25) 3px 3px 0px 0px;box-sizing: border-box;\">\n    <section style=\"text-align: center;color: rgb(255,255,255);letter-spacing: 2px;font-size: 17px;box-sizing: border-box;\">\n      <p style=\"white-space: normal;margin: 0px;padding: 0px;box-sizing: border-box;\"><strong style=\"box-sizing: border-box;\">{{ title }}</strong></p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "title_gradient_001",
+      "category": "title",
+      "description": "渐变背景大标题卡片，蓝紫色渐变背景+白色大字标题+副标题，底部圆弧装饰，视觉冲击力强",
+      "tags": [
+        "渐变",
+        "蓝色",
+        "紫色",
+        "大标题",
+        "背景色",
+        "居中",
+        "醒目"
+      ],
+      "variables": {
+        "title": "主标题文字",
+        "subtitle": "副标题/引导语"
+      },
+      "html_template": "<section style=\"margin: 0px 0px 15px;box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);border-radius: 0 0 30px 30px;padding: 45px 25px 35px;text-align: center;box-sizing: border-box;\">\n    <section style=\"margin-bottom: 12px;box-sizing: border-box;\">\n      <span style=\"display: inline-block;background: rgba(255,255,255,0.2);border-radius: 20px;padding: 4px 18px;font-size: 12px;color: rgba(255,255,255,0.9);letter-spacing: 2px;box-sizing: border-box;\">✦ 精选好文 ✦</span>\n    </section>\n    <p style=\"margin: 0px 0px 15px;padding: 0px;font-size: 24px;font-weight: bold;color: #ffffff;letter-spacing: 2px;line-height: 1.5;text-shadow: 0 2px 4px rgba(0,0,0,0.1);box-sizing: border-box;\">{{ title }}</p>\n    <section style=\"width: 40px;height: 3px;background: rgba(255,255,255,0.5);margin: 0 auto 12px;border-radius: 2px;box-sizing: border-box;\"></section>\n    <p style=\"margin: 0px;padding: 0px;font-size: 14px;color: rgba(255,255,255,0.85);letter-spacing: 1px;line-height: 1.6;box-sizing: border-box;\">{{ subtitle }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "quote_box_001",
+      "category": "quote",
+      "description": "引言/导读框，浅蓝灰色背景+左侧蓝色粗竖线+斜体引言文字，适合文章开头引导语或重要引述",
+      "tags": [
+        "引言",
+        "引用",
+        "导读",
+        "蓝色",
+        "背景",
+        "竖线",
+        "开场"
+      ],
+      "variables": {
+        "content": "引言/导读文字内容"
+      },
+      "html_template": "<section style=\"margin: 12px 5% 15px;box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);border-radius: 12px;padding: 20px 20px 20px 24px;border-left: 4px solid #667eea;box-sizing: border-box;\">\n    <p style=\"margin: 0px;padding: 0px;font-size: 15px;color: #555;line-height: 2;letter-spacing: 1px;font-style: italic;box-sizing: border-box;\">💡 {{ content }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "numbered_card_rich_001",
+      "category": "numbered_content",
+      "description": "富视觉编号内容卡片，带渐变色编号圆圈+彩色标题+白色卡片正文+左侧装饰线+底部阴影，适合步骤/要点展示",
+      "tags": [
+        "编号",
+        "卡片",
+        "渐变",
+        "圆圈",
+        "阴影",
+        "正文",
+        "步骤",
+        "彩色"
+      ],
+      "variables": {
+        "number": "编号数字（如01）",
+        "title": "标题文字",
+        "content": "正文内容"
+      },
+      "html_template": "<section style=\"margin: 10px 4% 18px;box-sizing: border-box;\">\n  <section style=\"background: #ffffff;border-radius: 16px;box-shadow: 0 4px 15px rgba(102,126,234,0.12);overflow: hidden;box-sizing: border-box;\">\n    <section style=\"background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);padding: 16px 20px;display: flex;align-items: center;box-sizing: border-box;\">\n      <section style=\"width: 42px;height: 42px;background: rgba(255,255,255,0.25);border-radius: 50%;display: flex;align-items: center;justify-content: center;flex-shrink: 0;box-sizing: border-box;\">\n        <span style=\"font-size: 18px;font-weight: bold;color: #ffffff;box-sizing: border-box;\">{{ number }}</span>\n      </section>\n      <p style=\"margin: 0px 0px 0px 14px;padding: 0px;font-size: 17px;font-weight: bold;color: #ffffff;letter-spacing: 1px;line-height: 1.4;box-sizing: border-box;\">{{ title }}</p>\n    </section>\n    <section style=\"padding: 18px 20px 20px;border-left: 3px solid #667eea;margin-left: 20px;box-sizing: border-box;\">\n      <p style=\"margin: 0px;padding: 0px;font-size: 14.5px;color: #555;line-height: 2;letter-spacing: 1px;box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "divider_emoji_001",
+      "category": "divider",
+      "description": "装饰性分隔线，中间有小圆点或星号装饰，两侧渐变细线，用于段落间视觉分隔",
+      "tags": [
+        "分隔线",
+        "装饰",
+        "渐变",
+        "居中",
+        "优雅"
+      ],
+      "variables": {},
+      "html_template": "<section style=\"margin: 18px 10% 18px;text-align: center;box-sizing: border-box;\">\n  <section style=\"display: flex;align-items: center;justify-content: center;box-sizing: border-box;\">\n    <section style=\"flex: 1;height: 1px;background: linear-gradient(to right, transparent, #c5cae9);box-sizing: border-box;\"></section>\n    <span style=\"margin: 0 15px;font-size: 16px;color: #9fa8da;box-sizing: border-box;\">✦</span>\n    <section style=\"flex: 1;height: 1px;background: linear-gradient(to left, transparent, #c5cae9);box-sizing: border-box;\"></section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "body_styled_001",
+      "category": "body",
+      "description": "带浅色背景的正文段落，圆角容器+微妙渐变背景+标准正文排版，比纯白底更有层次感",
+      "tags": [
+        "正文",
+        "背景",
+        "浅色",
+        "圆角",
+        "段落",
+        "层次"
+      ],
+      "variables": {
+        "content": "正文文字内容"
+      },
+      "html_template": "<section style=\"margin: 10px 5% 12px;box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(to bottom right, #fafbff, #f0f4ff);border-radius: 10px;padding: 18px 20px;box-sizing: border-box;\">\n    <p style=\"margin: 0px;padding: 0px;text-indent: 2em;font-size: 15px;color: #444;line-height: 2;letter-spacing: 1.5px;box-sizing: border-box;\">{{ content }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "tip_box_001",
+      "category": "card",
+      "description": "温馨提示/小贴士框，浅黄色背景+左侧橙色竖线+灯泡图标+提示文字，适合注意事项和温馨提示",
+      "tags": [
+        "提示",
+        "温馨",
+        "黄色",
+        "注意",
+        "贴士",
+        "图标"
+      ],
+      "variables": {
+        "content": "提示/注意事项文字"
+      },
+      "html_template": "<section style=\"margin: 12px 5% 15px;box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #fff9e6 0%, #fff3cd 100%);border-radius: 12px;padding: 18px 18px 18px 22px;border-left: 4px solid #ffa726;box-shadow: 0 2px 8px rgba(255,167,38,0.1);box-sizing: border-box;\">\n    <p style=\"margin: 0px 0px 6px;padding: 0px;font-size: 14px;font-weight: bold;color: #e65100;letter-spacing: 1px;box-sizing: border-box;\">⚠️ 温馨提示</p>\n    <p style=\"margin: 0px;padding: 0px;font-size: 14px;color: #6d4c00;line-height: 1.9;letter-spacing: 1px;box-sizing: border-box;\">{{ content }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "summary_card_001",
+      "category": "card",
+      "description": "总结/结语卡片，渐变绿色背景+白色文字+圆角大阴影+星号装饰，适合文章末尾总结段落",
+      "tags": [
+        "总结",
+        "结语",
+        "绿色",
+        "渐变",
+        "卡片",
+        "结尾",
+        "白色文字"
+      ],
+      "variables": {
+        "content": "总结/结语文字内容"
+      },
+      "html_template": "<section style=\"margin: 15px 4% 18px;box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #43a047 0%, #66bb6a 50%, #81c784 100%);border-radius: 16px;padding: 24px 22px;box-shadow: 0 6px 20px rgba(67,160,71,0.2);box-sizing: border-box;\">\n    <section style=\"text-align: center;margin-bottom: 10px;box-sizing: border-box;\">\n      <span style=\"font-size: 12px;color: rgba(255,255,255,0.8);letter-spacing: 3px;box-sizing: border-box;\">— ✦ 写在最后 ✦ —</span>\n    </section>\n    <p style=\"margin: 0px;padding: 0px;font-size: 15px;color: #ffffff;line-height: 2;letter-spacing: 1.5px;text-indent: 2em;box-sizing: border-box;\">{{ content }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "section_title_rich_001",
+      "category": "section_title",
+      "description": "带装饰的章节标题，左侧渐变竖条+标题文字+右侧细线延伸，现代感强烈的分段标题",
+      "tags": [
+        "章节标题",
+        "装饰线",
+        "渐变",
+        "现代",
+        "分段",
+        "蓝色"
+      ],
+      "variables": {
+        "title": "章节标题文字"
+      },
+      "html_template": "<section style=\"margin: 20px 5% 12px;box-sizing: border-box;\">\n  <section style=\"display: flex;align-items: center;box-sizing: border-box;\">\n    <section style=\"width: 4px;height: 22px;background: linear-gradient(to bottom, #667eea, #764ba2);border-radius: 2px;flex-shrink: 0;box-sizing: border-box;\"></section>\n    <p style=\"margin: 0px 0px 0px 12px;padding: 0px;font-size: 18px;font-weight: bold;color: #333;letter-spacing: 2px;flex-shrink: 0;box-sizing: border-box;\">{{ title }}</p>\n    <section style=\"flex: 1;height: 1px;background: linear-gradient(to right, #c5cae9, transparent);margin-left: 15px;box-sizing: border-box;\"></section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "credits_styled_001",
+      "category": "paragraph",
+      "description": "精美署名/底部信息块，上方双色渐变分隔线+居中署名文字+淡色背景圆角框",
+      "tags": [
+        "署名",
+        "底部信息",
+        "居中",
+        "装饰线",
+        "渐变"
+      ],
+      "variables": {
+        "credits": "署名/编辑信息文字"
+      },
+      "html_template": "<section style=\"margin: 25px 8% 10px;box-sizing: border-box;\">\n  <section style=\"height: 2px;background: linear-gradient(to right, transparent, #c5cae9, #b39ddb, #c5cae9, transparent);border-radius: 1px;margin-bottom: 18px;box-sizing: border-box;\"></section>\n  <section style=\"background: #f8f9ff;border-radius: 10px;padding: 15px 18px;text-align: center;box-sizing: border-box;\">\n    <p style=\"margin: 0px;padding: 0px;font-size: 12px;color: #999;line-height: 2;letter-spacing: 1px;box-sizing: border-box;\">{{ credits }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "subtitle_decorated_001",
+      "category": "subtitle",
+      "description": "居中装饰副标题，两侧菱形装饰+渐变下划线+号召性文字，适合引出重点内容",
+      "tags": [
+        "副标题",
+        "居中",
+        "装饰",
+        "号召",
+        "引导",
+        "菱形"
+      ],
+      "variables": {
+        "title": "副标题/引导文字"
+      },
+      "html_template": "<section style=\"margin: 15px 5% 12px;text-align: center;box-sizing: border-box;\">\n  <section style=\"display: inline-block;position: relative;padding: 8px 25px;box-sizing: border-box;\">\n    <span style=\"position: absolute;left: 0;top: 50%;transform: translateY(-50%);font-size: 10px;color: #9fa8da;box-sizing: border-box;\">◆</span>\n    <p style=\"margin: 0px;padding: 0px;font-size: 16px;font-weight: bold;color: #4a4a6a;letter-spacing: 2px;box-sizing: border-box;\">{{ title }}</p>\n    <section style=\"width: 80%;height: 2px;background: linear-gradient(to right, transparent, #667eea, transparent);margin: 6px auto 0;border-radius: 1px;box-sizing: border-box;\"></section>\n    <span style=\"position: absolute;right: 0;top: 50%;transform: translateY(-50%);font-size: 10px;color: #9fa8da;box-sizing: border-box;\">◆</span>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "highlight_box_001",
+      "category": "card",
+      "description": "信息高亮框，浅蓝渐变背景+蓝色左竖线+图标+醒目内容，适合强调关键信息或数据",
+      "tags": [
+        "高亮",
+        "蓝色",
+        "信息",
+        "强调",
+        "数据",
+        "关键"
+      ],
+      "variables": {
+        "content": "需要高亮的关键信息内容"
+      },
+      "html_template": "<section style=\"margin: 12px 5% 15px;box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #e3f2fd 0%, #e8eaf6 100%);border-radius: 12px;padding: 18px 18px 18px 22px;border-left: 4px solid #42a5f5;box-shadow: 0 2px 8px rgba(66,165,245,0.1);box-sizing: border-box;\">\n    <p style=\"margin: 0px;padding: 0px;font-size: 14.5px;color: #1565c0;line-height: 2;letter-spacing: 1px;font-weight: 500;box-sizing: border-box;\">📌 {{ content }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "title_warm_001",
+      "category": "title",
+      "description": "暖色系渐变大标题，橙红色渐变背景+白色文字+装饰标签+底部波浪感圆弧，适合活泼/健康类文章",
+      "tags": [
+        "暖色",
+        "橙色",
+        "红色",
+        "活泼",
+        "健康",
+        "渐变",
+        "大标题"
+      ],
+      "variables": {
+        "title": "主标题文字",
+        "subtitle": "副标题/引导语"
+      },
+      "html_template": "<section style=\"margin: 0px 0px 15px;box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 50%, #f0932b 100%);border-radius: 0 0 25px 25px;padding: 40px 25px 30px;text-align: center;box-sizing: border-box;\">\n    <section style=\"margin-bottom: 10px;box-sizing: border-box;\">\n      <span style=\"display: inline-block;background: rgba(255,255,255,0.2);border-radius: 20px;padding: 4px 16px;font-size: 12px;color: rgba(255,255,255,0.9);letter-spacing: 2px;box-sizing: border-box;\">🌿 健康生活 🌿</span>\n    </section>\n    <p style=\"margin: 0px 0px 12px;padding: 0px;font-size: 23px;font-weight: bold;color: #ffffff;letter-spacing: 2px;line-height: 1.5;box-sizing: border-box;\">{{ title }}</p>\n    <section style=\"width: 40px;height: 3px;background: rgba(255,255,255,0.5);margin: 0 auto 10px;border-radius: 2px;box-sizing: border-box;\"></section>\n    <p style=\"margin: 0px;padding: 0px;font-size: 13px;color: rgba(255,255,255,0.85);letter-spacing: 1px;box-sizing: border-box;\">{{ subtitle }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "numbered_card_warm_001",
+      "category": "numbered_content",
+      "description": "暖色系编号内容卡片，橙色渐变编号圆圈+彩色标题栏+白色正文区+阴影，适合健康/生活类文章",
+      "tags": [
+        "编号",
+        "暖色",
+        "橙色",
+        "卡片",
+        "步骤",
+        "圆圈",
+        "健康"
+      ],
+      "variables": {
+        "number": "编号数字",
+        "title": "标题文字",
+        "content": "正文内容"
+      },
+      "html_template": "<section style=\"margin: 10px 4% 18px;box-sizing: border-box;\">\n  <section style=\"background: #ffffff;border-radius: 16px;box-shadow: 0 4px 15px rgba(238,90,36,0.1);overflow: hidden;box-sizing: border-box;\">\n    <section style=\"background: linear-gradient(135deg, #ff6b6b 0%, #f0932b 100%);padding: 14px 20px;display: flex;align-items: center;box-sizing: border-box;\">\n      <section style=\"width: 40px;height: 40px;background: rgba(255,255,255,0.25);border-radius: 50%;display: flex;align-items: center;justify-content: center;flex-shrink: 0;box-sizing: border-box;\">\n        <span style=\"font-size: 17px;font-weight: bold;color: #fff;box-sizing: border-box;\">{{ number }}</span>\n      </section>\n      <p style=\"margin: 0px 0px 0px 14px;padding: 0px;font-size: 16px;font-weight: bold;color: #ffffff;letter-spacing: 1px;box-sizing: border-box;\">{{ title }}</p>\n    </section>\n    <section style=\"padding: 16px 20px 18px;border-left: 3px solid #ff8a65;margin-left: 18px;box-sizing: border-box;\">\n      <p style=\"margin: 0px;padding: 0px;font-size: 14.5px;color: #555;line-height: 2;letter-spacing: 1px;box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "numbered_card_green_001",
+      "category": "numbered_content",
+      "description": "绿色系编号内容卡片，绿色渐变编号圆圈+标题栏+正文区+阴影，适合效率/成长类文章",
+      "tags": [
+        "编号",
+        "绿色",
+        "卡片",
+        "步骤",
+        "效率",
+        "成长"
+      ],
+      "variables": {
+        "number": "编号数字",
+        "title": "标题文字",
+        "content": "正文内容"
+      },
+      "html_template": "<section style=\"margin: 10px 4% 18px;box-sizing: border-box;\">\n  <section style=\"background: #ffffff;border-radius: 16px;box-shadow: 0 4px 15px rgba(76,175,80,0.1);overflow: hidden;box-sizing: border-box;\">\n    <section style=\"background: linear-gradient(135deg, #43a047 0%, #66bb6a 100%);padding: 14px 20px;display: flex;align-items: center;box-sizing: border-box;\">\n      <section style=\"width: 40px;height: 40px;background: rgba(255,255,255,0.25);border-radius: 50%;display: flex;align-items: center;justify-content: center;flex-shrink: 0;box-sizing: border-box;\">\n        <span style=\"font-size: 17px;font-weight: bold;color: #fff;box-sizing: border-box;\">{{ number }}</span>\n      </section>\n      <p style=\"margin: 0px 0px 0px 14px;padding: 0px;font-size: 16px;font-weight: bold;color: #ffffff;letter-spacing: 1px;box-sizing: border-box;\">{{ title }}</p>\n    </section>\n    <section style=\"padding: 16px 20px 18px;border-left: 3px solid #81c784;margin-left: 18px;box-sizing: border-box;\">\n      <p style=\"margin: 0px;padding: 0px;font-size: 14.5px;color: #555;line-height: 2;letter-spacing: 1px;box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "header_decoration_001",
+      "category": "divider",
+      "description": "文章头部装饰条，渐变色细条+下方小三角形指示，放在标题前增加层次感",
+      "tags": [
+        "头部",
+        "装饰",
+        "渐变",
+        "顶部"
+      ],
+      "variables": {},
+      "html_template": "<section style=\"margin: 0px 0px 5px;box-sizing: border-box;\">\n  <section style=\"height: 4px;background: linear-gradient(to right, #667eea, #764ba2, #ee5a24, #f0932b);border-radius: 0 0 2px 2px;box-sizing: border-box;\"></section>\n</section>"
+    },
+    {
+      "template_id": "summary_card_warm_001",
+      "category": "card",
+      "description": "暖色总结/结语卡片，橙红渐变背景+白色文字+阴影，适合健康/生活类文章结尾",
+      "tags": [
+        "总结",
+        "结语",
+        "暖色",
+        "橙色",
+        "结尾"
+      ],
+      "variables": {
+        "content": "总结/结语内容"
+      },
+      "html_template": "<section style=\"margin: 15px 4% 18px;box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #ff6b6b 0%, #f0932b 100%);border-radius: 16px;padding: 22px;box-shadow: 0 6px 20px rgba(238,90,36,0.15);box-sizing: border-box;\">\n    <section style=\"text-align: center;margin-bottom: 8px;box-sizing: border-box;\">\n      <span style=\"font-size: 12px;color: rgba(255,255,255,0.8);letter-spacing: 3px;box-sizing: border-box;\">— ✦ 写在最后 ✦ —</span>\n    </section>\n    <p style=\"margin: 0px;padding: 0px;font-size: 15px;color: #ffffff;line-height: 2;letter-spacing: 1.5px;text-indent: 2em;box-sizing: border-box;\">{{ content }}</p>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "image_full_width_001",
+      "category": "image",
+      "description": "全宽圆角图片+灰色底部图注，适合文章中间的大图展示",
+      "tags": [
+        "全宽",
+        "圆角",
+        "图注",
+        "居中",
+        "配图"
+      ],
+      "variables": {
+        "image_url": "图片地址",
+        "caption": "图片说明文字（图注）"
+      },
+      "html_template": "<section style=\"margin: 18px 4% 15px;box-sizing: border-box;\">\n  <section style=\"border-radius: 12px;overflow: hidden;box-shadow: 0 4px 15px rgba(0,0,0,0.08);box-sizing: border-box;\">\n    <img data-src=\"{{ image_url }}\" style=\"width: 100%;max-width: 100%;vertical-align: middle;display: block;box-sizing: border-box;\" width=\"100%\"/>\n  </section>\n  <section style=\"text-align: center;margin-top: 8px;box-sizing: border-box;\">\n    <span style=\"font-size: 12px;color: #999999;letter-spacing: 1px;line-height: 1.6;box-sizing: border-box;\">▲ {{ caption }}</span>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "image_card_001",
+      "category": "image",
+      "description": "白色卡片包裹的图片+标题+描述文字，适合图文结合的内容展示",
+      "tags": [
+        "卡片",
+        "图文",
+        "白色",
+        "阴影",
+        "圆角",
+        "配图"
+      ],
+      "variables": {
+        "image_url": "图片地址",
+        "title": "图片标题",
+        "content": "图片描述文字"
+      },
+      "html_template": "<section style=\"margin: 15px 4%;box-sizing: border-box;\">\n  <section style=\"background: #ffffff;border-radius: 14px;overflow: hidden;box-shadow: 0 4px 20px rgba(0,0,0,0.08);box-sizing: border-box;\">\n    <section style=\"line-height: 0;box-sizing: border-box;\">\n      <img data-src=\"{{ image_url }}\" style=\"width: 100%;max-width: 100%;vertical-align: middle;display: block;box-sizing: border-box;\" width=\"100%\"/>\n    </section>\n    <section style=\"padding: 16px 20px;box-sizing: border-box;\">\n      <section style=\"font-size: 16px;font-weight: bold;color: #333333;margin-bottom: 8px;line-height: 1.6;box-sizing: border-box;\">\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ title }}</p>\n      </section>\n      <section style=\"font-size: 14px;color: #666666;line-height: 1.8;letter-spacing: 1px;box-sizing: border-box;\">\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ content }}</p>\n      </section>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "image_with_text_001",
+      "category": "image",
+      "description": "左图右文排版，图片占40%宽度+右侧标题和描述，适合产品或人物介绍",
+      "tags": [
+        "左图右文",
+        "图文并排",
+        "卡片",
+        "介绍",
+        "配图"
+      ],
+      "variables": {
+        "image_url": "图片地址",
+        "title": "标题文字",
+        "content": "描述文字"
+      },
+      "html_template": "<section style=\"margin: 15px 4%;box-sizing: border-box;\">\n  <section style=\"display: flex;flex-direction: row;background: #ffffff;border-radius: 12px;overflow: hidden;box-shadow: 0 3px 15px rgba(0,0,0,0.06);box-sizing: border-box;\">\n    <section style=\"width: 40%;min-height: 160px;flex-shrink: 0;line-height: 0;box-sizing: border-box;\">\n      <img data-src=\"{{ image_url }}\" style=\"width: 100%;height: 100%;object-fit: cover;vertical-align: middle;display: block;box-sizing: border-box;\" width=\"100%\"/>\n    </section>\n    <section style=\"flex: 1;padding: 18px 20px;display: flex;flex-direction: column;justify-content: center;box-sizing: border-box;\">\n      <section style=\"font-size: 16px;font-weight: bold;color: #333333;margin-bottom: 10px;line-height: 1.5;box-sizing: border-box;\">\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ title }}</p>\n      </section>\n      <section style=\"font-size: 13px;color: #888888;line-height: 1.8;letter-spacing: 0.5px;box-sizing: border-box;\">\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ content }}</p>\n      </section>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "image_banner_gradient_001",
+      "category": "banner",
+      "description": "图片+底部渐变遮罩+白色标题文字，适合文章头图或章节封面",
+      "tags": [
+        "banner",
+        "渐变遮罩",
+        "头图",
+        "封面",
+        "全宽",
+        "白色文字"
+      ],
+      "variables": {
+        "image_url": "背景图片地址",
+        "title": "标题文字",
+        "subtitle": "副标题文字"
+      },
+      "html_template": "<section style=\"margin: 0px 0px 15px;box-sizing: border-box;\">\n  <section style=\"position: relative;width: 100%;min-height: 220px;overflow: hidden;border-radius: 0 0 16px 16px;box-sizing: border-box;\">\n    <img data-src=\"{{ image_url }}\" style=\"width: 100%;max-width: 100%;vertical-align: middle;display: block;box-sizing: border-box;\" width=\"100%\"/>\n    <section style=\"position: absolute;bottom: 0;left: 0;right: 0;padding: 40px 24px 20px;background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 100%);box-sizing: border-box;\">\n      <section style=\"font-size: 22px;font-weight: bold;color: #ffffff;line-height: 1.4;letter-spacing: 1px;margin-bottom: 6px;box-sizing: border-box;\">\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ title }}</p>\n      </section>\n      <section style=\"font-size: 13px;color: rgba(255,255,255,0.8);line-height: 1.6;letter-spacing: 0.5px;box-sizing: border-box;\">\n        <p style=\"margin: 0px;padding: 0px;box-sizing: border-box;\">{{ subtitle }}</p>\n      </section>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "image_gallery_001",
+      "category": "image",
+      "description": "两张图并排展示，中间有间距，底部可选图注，适合对比或多图展示",
+      "tags": [
+        "双图",
+        "并排",
+        "对比",
+        "画廊",
+        "配图"
+      ],
+      "variables": {
+        "image_url_1": "左侧图片地址",
+        "image_url_2": "右侧图片地址",
+        "caption": "图片说明文字"
+      },
+      "html_template": "<section style=\"margin: 15px 4%;box-sizing: border-box;\">\n  <section style=\"display: flex;flex-direction: row;gap: 8px;box-sizing: border-box;\">\n    <section style=\"flex: 1;border-radius: 10px;overflow: hidden;box-shadow: 0 3px 12px rgba(0,0,0,0.06);line-height: 0;box-sizing: border-box;\">\n      <img data-src=\"{{ image_url_1 }}\" style=\"width: 100%;max-width: 100%;vertical-align: middle;display: block;box-sizing: border-box;\" width=\"100%\"/>\n    </section>\n    <section style=\"flex: 1;border-radius: 10px;overflow: hidden;box-shadow: 0 3px 12px rgba(0,0,0,0.06);line-height: 0;box-sizing: border-box;\">\n      <img data-src=\"{{ image_url_2 }}\" style=\"width: 100%;max-width: 100%;vertical-align: middle;display: block;box-sizing: border-box;\" width=\"100%\"/>\n    </section>\n  </section>\n  <section style=\"text-align: center;margin-top: 8px;box-sizing: border-box;\">\n    <span style=\"font-size: 12px;color: #999999;letter-spacing: 1px;line-height: 1.6;box-sizing: border-box;\">{{ caption }}</span>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "quote_elegant_001",
+      "category": "quote",
+      "description": "优雅引言框，浅灰背景+左侧紫色渐变竖线+斜体引言文字+右下角引号装饰，适合文艺/文化类文章",
+      "tags": [
+        "紫色",
+        "渐变",
+        "圆角",
+        "文艺",
+        "优雅",
+        "引言",
+        "竖线装饰",
+        "斜体"
+      ],
+      "variables": {
+        "content": "引言/导读文字内容"
+      },
+      "html_template": "<section style=\"margin: 15px 20px; box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #f8f6ff 0%, #f0ecf8 100%); border-left: 4px solid; border-image: linear-gradient(180deg, #9b59b6, #8e44ad) 1; border-radius: 0 12px 12px 0; padding: 20px 25px 20px 20px; position: relative; box-sizing: border-box;\">\n    <section style=\"font-size: 15px; color: #555555; line-height: 1.8; letter-spacing: 1px; font-style: italic; box-sizing: border-box;\">\n      <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ content }}</p>\n    </section>\n    <section style=\"position: absolute; right: 15px; bottom: 8px; font-size: 36px; color: rgba(155, 89, 182, 0.15); font-family: Georgia, serif; line-height: 1; box-sizing: border-box;\">”</section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "quote_modern_001",
+      "category": "quote",
+      "description": "现代引言框，深色背景+白色文字+顶部渐变装饰线+底部作者署名，适合科技/商务类文章",
+      "tags": [
+        "深色",
+        "现代",
+        "渐变",
+        "科技",
+        "商务",
+        "引言",
+        "装饰线",
+        "白色文字"
+      ],
+      "variables": {
+        "content": "引言/导读文字内容",
+        "author": "引言作者/来源"
+      },
+      "html_template": "<section style=\"margin: 15px 20px; box-sizing: border-box;\">\n  <section style=\"background-color: #1a1a2e; border-radius: 12px; overflow: hidden; box-sizing: border-box;\">\n    <section style=\"height: 4px; background: linear-gradient(90deg, #3498db, #2ecc71, #e74c3c); box-sizing: border-box;\"></section>\n    <section style=\"padding: 22px 25px 18px; box-sizing: border-box;\">\n      <section style=\"font-size: 15px; color: #e0e0e0; line-height: 1.9; letter-spacing: 1px; box-sizing: border-box;\">\n        <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ content }}</p>\n      </section>\n      <section style=\"text-align: right; margin-top: 12px; font-size: 13px; color: #888888; box-sizing: border-box;\">\n        <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">—— {{ author }}</p>\n      </section>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "quote_warm_001",
+      "category": "quote",
+      "description": "暖色引言框，浅橙色背景+左侧橙色圆点装饰+引言文字，适合生活/美食/健康类文章",
+      "tags": [
+        "橙色",
+        "暖色",
+        "圆角",
+        "清新",
+        "活泼",
+        "引言",
+        "圆点装饰"
+      ],
+      "variables": {
+        "content": "引言/导读文字内容"
+      },
+      "html_template": "<section style=\"margin: 15px 20px; box-sizing: border-box;\">\n  <section style=\"display: flex; flex-flow: row; background: linear-gradient(135deg, #fff8f0 0%, #fff3e6 100%); border-radius: 12px; padding: 18px 22px; box-sizing: border-box;\">\n    <section style=\"flex: 0 0 auto; width: 8px; margin-right: 15px; box-sizing: border-box;\">\n      <section style=\"width: 8px; height: 8px; border-radius: 50%; background-color: #ff6827; margin-bottom: 6px; box-sizing: border-box;\"></section>\n      <section style=\"width: 8px; height: 8px; border-radius: 50%; background-color: #ffaa5c; margin-bottom: 6px; box-sizing: border-box;\"></section>\n      <section style=\"width: 8px; height: 8px; border-radius: 50%; background-color: #ffd699; box-sizing: border-box;\"></section>\n    </section>\n    <section style=\"flex: 1; font-size: 15px; color: #5a4a3a; line-height: 1.8; letter-spacing: 1px; box-sizing: border-box;\">\n      <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "divider_gradient_001",
+      "category": "divider",
+      "description": "渐变色分隔线，从左到右蓝紫渐变+中间钻石装饰，现代感强烈",
+      "tags": [
+        "蓝色",
+        "紫色",
+        "渐变",
+        "现代",
+        "钻石装饰",
+        "分隔"
+      ],
+      "variables": {},
+      "html_template": "<section style=\"margin: 20px 30px; display: flex; align-items: center; box-sizing: border-box;\">\n  <section style=\"flex: 1; height: 1px; background: linear-gradient(90deg, transparent, #3498db); box-sizing: border-box;\"></section>\n  <section style=\"margin: 0 12px; color: #9b59b6; font-size: 12px; box-sizing: border-box;\">◆</section>\n  <section style=\"flex: 1; height: 1px; background: linear-gradient(90deg, #9b59b6, transparent); box-sizing: border-box;\"></section>\n</section>"
+    },
+    {
+      "template_id": "divider_dots_001",
+      "category": "divider",
+      "description": "三圆点分隔线，居中三个渐变色圆点，简约清新风格",
+      "tags": [
+        "多彩",
+        "简约",
+        "清新",
+        "圆点装饰",
+        "居中",
+        "分隔"
+      ],
+      "variables": {},
+      "html_template": "<section style=\"margin: 18px 0; text-align: center; box-sizing: border-box;\">\n  <section style=\"display: inline-flex; align-items: center; gap: 8px; box-sizing: border-box;\">\n    <section style=\"width: 6px; height: 6px; border-radius: 50%; background-color: #3498db; box-sizing: border-box;\"></section>\n    <section style=\"width: 8px; height: 8px; border-radius: 50%; background: linear-gradient(135deg, #e74c3c, #ff6827); box-sizing: border-box;\"></section>\n    <section style=\"width: 6px; height: 6px; border-radius: 50%; background-color: #2ecc71; box-sizing: border-box;\"></section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "divider_wave_001",
+      "category": "divider",
+      "description": "波浪线分隔线，使用重复的波浪字符+渐变色，活泼可爱风格",
+      "tags": [
+        "多彩",
+        "渐变",
+        "活泼",
+        "可爱",
+        "波浪",
+        "分隔"
+      ],
+      "variables": {},
+      "html_template": "<section style=\"margin: 15px 30px; text-align: center; box-sizing: border-box;\">\n  <section style=\"font-size: 16px; letter-spacing: 4px; background: linear-gradient(90deg, #ff6b6b, #ffa07a, #ffd700, #98fb98, #87ceeb, #dda0dd); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; box-sizing: border-box;\">〰〰〰〰〰〰〰</section>\n</section>"
+    },
+    {
+      "template_id": "body_card_001",
+      "category": "body",
+      "description": "卡片式正文段落，白色卡片+微阴影+左侧蓝色装饰线+标准正文排版，层次感强",
+      "tags": [
+        "白色",
+        "蓝色",
+        "阴影",
+        "圆角",
+        "卡片",
+        "现代",
+        "正文",
+        "竖线装饰"
+      ],
+      "variables": {
+        "content": "正文文字内容"
+      },
+      "html_template": "<section style=\"margin: 12px 16px; box-sizing: border-box;\">\n  <section style=\"background-color: #ffffff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border-left: 3px solid #3498db; padding: 18px 20px; box-sizing: border-box;\">\n    <section style=\"font-size: 15px; color: #3f3f3f; line-height: 2.0; letter-spacing: 1.5px; text-align: justify; box-sizing: border-box;\">\n      <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "body_indent_001",
+      "category": "body",
+      "description": "首行缩进正文段落，浅米色背景+圆角+首行缩进2em+舒适行高，适合长文阅读",
+      "tags": [
+        "米色",
+        "暖色",
+        "圆角",
+        "简约",
+        "正文",
+        "首行缩进",
+        "舒适阅读"
+      ],
+      "variables": {
+        "content": "正文文字内容"
+      },
+      "html_template": "<section style=\"margin: 10px 16px; box-sizing: border-box;\">\n  <section style=\"background-color: #faf8f5; border-radius: 8px; padding: 18px 22px; box-sizing: border-box;\">\n    <section style=\"font-size: 15px; color: #444444; line-height: 2.0; letter-spacing: 1.5px; text-indent: 2em; text-align: justify; box-sizing: border-box;\">\n      <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "body_highlight_001",
+      "category": "body",
+      "description": "带高亮标记的正文段落，浅绿色背景+绿色左边框+正文内容，适合重要段落强调",
+      "tags": [
+        "绿色",
+        "清新",
+        "边框",
+        "圆角",
+        "正文",
+        "高亮",
+        "强调"
+      ],
+      "variables": {
+        "content": "正文文字内容"
+      },
+      "html_template": "<section style=\"margin: 12px 16px; box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #f0fff4 0%, #e8f8f0 100%); border-left: 3px solid #2ecc71; border-radius: 0 8px 8px 0; padding: 18px 22px; box-sizing: border-box;\">\n    <section style=\"font-size: 15px; color: #2d5a3d; line-height: 2.0; letter-spacing: 1.5px; text-align: justify; box-sizing: border-box;\">\n      <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "section_title_badge_001",
+      "category": "section_title",
+      "description": "徽章式章节标题，蓝色渐变胶囊徽章+白色文字+右侧延伸线，适合科技/商务类文章",
+      "tags": [
+        "蓝色",
+        "渐变",
+        "胶囊",
+        "现代",
+        "科技",
+        "商务",
+        "章节标题",
+        "徽章"
+      ],
+      "variables": {
+        "title": "章节标题文字"
+      },
+      "html_template": "<section style=\"margin: 25px 16px 15px; display: flex; align-items: center; box-sizing: border-box;\">\n  <section style=\"flex: 0 0 auto; background: linear-gradient(135deg, #2c3e50, #3498db); border-radius: 20px; padding: 6px 20px; box-sizing: border-box;\">\n    <section style=\"font-size: 16px; color: #ffffff; font-weight: bold; letter-spacing: 2px; white-space: nowrap; box-sizing: border-box;\">\n      <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ title }}</p>\n    </section>\n  </section>\n  <section style=\"flex: 1; height: 1px; background: linear-gradient(90deg, #3498db, transparent); margin-left: 12px; box-sizing: border-box;\"></section>\n</section>"
+    },
+    {
+      "template_id": "section_title_underline_001",
+      "category": "section_title",
+      "description": "下划线章节标题，居中大字标题+下方双色渐变装饰线+两侧小圆点，简约大气",
+      "tags": [
+        "多彩",
+        "渐变",
+        "居中",
+        "简约",
+        "大气",
+        "章节标题",
+        "下划线",
+        "圆点装饰"
+      ],
+      "variables": {
+        "title": "章节标题文字"
+      },
+      "html_template": "<section style=\"margin: 25px 0 15px; text-align: center; box-sizing: border-box;\">\n  <section style=\"font-size: 18px; color: #2c3e50; font-weight: bold; letter-spacing: 2px; box-sizing: border-box;\">\n    <p style=\"margin: 0 0 8px; padding: 0; box-sizing: border-box;\">{{ title }}</p>\n  </section>\n  <section style=\"display: inline-flex; align-items: center; gap: 8px; box-sizing: border-box;\">\n    <section style=\"width: 5px; height: 5px; border-radius: 50%; background-color: #e74c3c; box-sizing: border-box;\"></section>\n    <section style=\"width: 60px; height: 3px; background: linear-gradient(90deg, #e74c3c, #3498db); border-radius: 2px; box-sizing: border-box;\"></section>\n    <section style=\"width: 5px; height: 5px; border-radius: 50%; background-color: #3498db; box-sizing: border-box;\"></section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "card_gradient_001",
+      "category": "card",
+      "description": "渐变背景信息卡片，蓝紫渐变背景+白色文字+圆角大阴影+标题+内容，适合重要信息展示",
+      "tags": [
+        "蓝色",
+        "紫色",
+        "渐变",
+        "阴影",
+        "圆角",
+        "现代",
+        "卡片",
+        "白色文字"
+      ],
+      "variables": {
+        "title": "卡片标题",
+        "content": "卡片内容文字"
+      },
+      "html_template": "<section style=\"margin: 15px 16px; box-sizing: border-box;\">\n  <section style=\"background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3); padding: 22px 25px; box-sizing: border-box;\">\n    <section style=\"font-size: 17px; color: #ffffff; font-weight: bold; letter-spacing: 1px; margin-bottom: 10px; box-sizing: border-box;\">\n      <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ title }}</p>\n    </section>\n    <section style=\"font-size: 14px; color: rgba(255,255,255,0.9); line-height: 1.8; letter-spacing: 1px; box-sizing: border-box;\">\n      <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ content }}</p>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "card_minimal_001",
+      "category": "card",
+      "description": "极简信息卡片，白色背景+细边框+顶部彩色装饰条+标题+内容，适合清新/简约风格",
+      "tags": [
+        "白色",
+        "简约",
+        "边框",
+        "圆角",
+        "清新",
+        "卡片",
+        "装饰线"
+      ],
+      "variables": {
+        "title": "卡片标题",
+        "content": "卡片内容文字"
+      },
+      "html_template": "<section style=\"margin: 15px 16px; box-sizing: border-box;\">\n  <section style=\"background-color: #ffffff; border: 1px solid #e8e8e8; border-radius: 10px; overflow: hidden; box-sizing: border-box;\">\n    <section style=\"height: 3px; background: linear-gradient(90deg, #ff6b6b, #ffd93d, #6bcb77, #4d96ff); box-sizing: border-box;\"></section>\n    <section style=\"padding: 20px 22px; box-sizing: border-box;\">\n      <section style=\"font-size: 16px; color: #2c3e50; font-weight: bold; letter-spacing: 1px; margin-bottom: 10px; box-sizing: border-box;\">\n        <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ title }}</p>\n      </section>\n      <section style=\"font-size: 14px; color: #666666; line-height: 1.8; letter-spacing: 1px; box-sizing: border-box;\">\n        <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ content }}</p>\n      </section>\n    </section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "credits_modern_001",
+      "category": "paragraph",
+      "description": "现代署名块，居中排列+上方渐变分隔线+编辑/审核信息+底部装饰圆点，适合正式文章",
+      "tags": [
+        "灰色",
+        "渐变",
+        "居中",
+        "现代",
+        "正式",
+        "署名",
+        "装饰线",
+        "圆点装饰"
+      ],
+      "variables": {
+        "editor": "编辑者姓名",
+        "reviewer": "审核者姓名"
+      },
+      "html_template": "<section style=\"margin: 30px 20px 15px; text-align: center; box-sizing: border-box;\">\n  <section style=\"width: 60px; height: 2px; background: linear-gradient(90deg, #bdc3c7, #95a5a6, #bdc3c7); margin: 0 auto 15px; border-radius: 1px; box-sizing: border-box;\"></section>\n  <section style=\"font-size: 12px; color: #999999; line-height: 2.0; letter-spacing: 1px; box-sizing: border-box;\">\n    <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">编辑 | {{ editor }}</p>\n    <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">审核 | {{ reviewer }}</p>\n  </section>\n  <section style=\"display: inline-flex; gap: 4px; margin-top: 10px; box-sizing: border-box;\">\n    <section style=\"width: 4px; height: 4px; border-radius: 50%; background-color: #bdc3c7; box-sizing: border-box;\"></section>\n    <section style=\"width: 4px; height: 4px; border-radius: 50%; background-color: #95a5a6; box-sizing: border-box;\"></section>\n    <section style=\"width: 4px; height: 4px; border-radius: 50%; background-color: #bdc3c7; box-sizing: border-box;\"></section>\n  </section>\n</section>"
+    },
+    {
+      "template_id": "footer_end_001",
+      "category": "paragraph",
+      "description": "文末结束标记，居中的 END 文字+两侧渐变线+底部版权信息，适合文章收尾",
+      "tags": [
+        "灰色",
+        "渐变",
+        "居中",
+        "简约",
+        "署名",
+        "结束标记",
+        "版权"
+      ],
+      "variables": {
+        "copyright": "版权/来源信息"
+      },
+      "html_template": "<section style=\"margin: 30px 20px 10px; box-sizing: border-box;\">\n  <section style=\"display: flex; align-items: center; margin-bottom: 12px; box-sizing: border-box;\">\n    <section style=\"flex: 1; height: 1px; background: linear-gradient(90deg, transparent, #d0d0d0); box-sizing: border-box;\"></section>\n    <section style=\"margin: 0 15px; font-size: 11px; color: #bbbbbb; letter-spacing: 3px; box-sizing: border-box;\">END</section>\n    <section style=\"flex: 1; height: 1px; background: linear-gradient(90deg, #d0d0d0, transparent); box-sizing: border-box;\"></section>\n  </section>\n  <section style=\"text-align: center; font-size: 11px; color: #cccccc; letter-spacing: 1px; box-sizing: border-box;\">\n    <p style=\"margin: 0; padding: 0; box-sizing: border-box;\">{{ copyright }}</p>\n  </section>\n</section>"
+    }
+  ]
+}
